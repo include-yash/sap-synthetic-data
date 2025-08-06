@@ -1,0 +1,21 @@
+age,gender,education,income,credit_score,loan_amount,loan_term,employment_years,marital_status,target
+25,Male,High School,45000,650,25000,36,2,Single,Rejected
+30,Female,Bachelor,60000,720,35000,48,5,Married,Approved
+35,Male,Master,80000,750,50000,60,8,Married,Approved
+28,Female,High School,35000,680,20000,24,3,Single,Rejected
+40,Male,Bachelor,90000,780,75000,72,12,Married,Approved
+22,Female,High School,30000,620,15000,24,1,Single,Rejected
+45,Male,Master,120000,800,100000,84,15,Married,Approved
+32,Female,Bachelor,55000,700,40000,48,6,Married,Approved
+27,Male,High School,40000,650,30000,36,4,Single,Rejected
+38,Female,Master,95000,760,80000,60,10,Married,Approved
+29,Male,Bachelor,50000,690,35000,48,5,Single,Rejected
+42,Female,Bachelor,85000,740,70000,60,11,Married,Approved
+24,Female,High School,32000,630,18000,24,2,Single,Rejected
+36,Male,Master,110000,790,90000,72,13,Married,Approved
+31,Female,Bachelor,58000,710,42000,48,7,Married,Approved
+26,Male,High School,38000,640,22000,36,3,Single,Rejected
+44,Female,Master,130000,810,120000,84,16,Married,Approved
+33,Male,Bachelor,62000,730,45000,48,6,Married,Approved
+23,Female,High School,28000,610,12000,24,1,Single,Rejected
+39,Male,Master,105000,770,85000,60,12,Married,Approved 
